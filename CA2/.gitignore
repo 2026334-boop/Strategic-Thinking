@@ -1,0 +1,6 @@
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+~$*.docx
+outputs/daily_product_panel.csv
